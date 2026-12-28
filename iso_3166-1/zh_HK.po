@@ -1578,7 +1578,7 @@ msgstr "圖瓦盧"
 
 #. Name for TWN, Official name for TWN
 msgid "Taiwan, Province of China"
-msgstr "中華民國"
+msgstr "中華人民共和國臺灣省"
 
 #. Common name for TWN
 msgid "Taiwan"
